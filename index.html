@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من فصل دراسي إلى عالم رقمي: حكايتي مع كيريو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2b580c; /* أخضر هادئ محفز للتعلم */
+            --primary-light: #f0f7ee;
+            --accent-color: #f69d3c; /* برتقالي دافئ للتأكيد والأيقونات */
+            --text-dark: #2d3748;
+            --text-muted: #4a5568;
+            --bg-light: #f8fafc;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1b3b07);
+            color: #ffffff;
+            padding: 60px 0 40px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* Main Content Styling */
+        main {
+            margin-top: 40px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 35px;
+            margin-bottom: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-right: 5px solid var(--primary-color);
+        }
+
+        .intro-card {
+            border-right-color: var(--accent-color);
+            background-color: #fffdf9;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Bullet Points Section */
+        .grid-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .grid-list li {
+            background-color: var(--primary-light);
+            padding: 15px 20px;
+            border-radius: 8px;
+            color: var(--text-dark);
+            font-weight: 500;
+            position: relative;
+        }
+
+        /* Highlight Boxes */
+        .highlight-box {
+            background-color: #eef6ec;
+            border-radius: var(--radius);
+            padding: 25px;
+            margin: 20px 0;
+            border: 1px dashed var(--primary-color);
+        }
+
+        .quote {
+            font-style: italic;
+            color: var(--primary-color);
+            font-weight: 700;
+            text-align: center;
+            font-size: 1.15rem;
+            margin: 20px 0;
+            padding: 10px;
+            background: var(--primary-light);
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.95rem;
+        }
+
+        footer p {
+            color: #cbd5e0;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.7rem;
+            }
+            
+            header p {
+                font-size: 0.95rem;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .grid-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>من فصل دراسي إلى عالم رقمي: حكايتي مع كيريو</h1>
+            <p>تجربة معلمة مصرية في رحلة تحويل الخوف من التكنولوجيا إلى شغف برمجي واعتزاز بالابتكار</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="card intro-card">
+            <h2>💻 عن منصة كيريو (QUREO) في مصر</h2>
+            <p>تُعد منصة "كيريو" اليابانية إحدى المنصات التعليمية المبتكرة التي تم اعتمادها لتعليم البرمجة والذكاء الاصطناعي لطلاب المرحلة الثانوية في مصر. تعتمد المنصة على التعلم القائم على اللعب والتفاعل، مما يساعد الطلاب على فهم البرمجة بلغة بسيطة وممتعة، ويعدهم لمهارات المستقبل الرقمي.</p>
+        </section>
+
+        <section class="card">
+            <h2>📖 القصة: بداية التحدي والشغف</h2>
+            <p>كانت الأيدي المترددة ترتفع واحدة تلو الأخرى، والعيون الملبدة بالحيرة تحدق في الشاشات اللامعة داخل معامل الحاسب الآلي. في اليوم الأول لمبادرة تطبيق منصة "كيريو" (QUREO) اليابانية مع طلاب الصف الأول الثانوي، ساد الفصل صمت شابه الخوف. همس طالب في المقعد الأمامي لنشجعه: <em>«يا أستاذة، البرمجة معقدة جداً وتتطلب لغات أجنبية صعبة.. كيف سنفهم الذكاء الاصطناعي؟»</em></p>
+            
+            <p>ابتسمت له بهدوء، وأدركت في تلك اللحظة أن دوري لن يقتصر على شرح المنهاج، بل سأكون الجسر الذي يعبرون عليه فوق حاجز الخوف. قلت لهم بلغة بسيطة وقريبة من قلوبهم: <em>«البرمجة ليست ألغازاً، بل هي مجرد طريقة لتتحدث بها مع الكمبيوتر وتنظم بها أفكارك.. ودعونا نبدأ اللعب مع كيريو.»</em></p>
+
+            <div class="quote">
+                "البرمجة ليست ألغازاً، بل هي مجرد طريقة لتتحدث بها مع الكمبيوتر وتنظم بها أفكارك."
+            </div>
+
+            <p>بدأنا الجلسات العملية، وكنت أتنقل بين المقاعد، لا لأعطي إجابات جاهزة، بل لأطرح أسئلة تحفز التفكير. أراقب الفروق الفردية بشغف؛ أساعد هذا الطالب الذي يتعثر في فهم إحداثيات الحركة، وأشجع تلك الطالبة المتفوقة على إضافة مؤشرات أكواد أكثر إبداعاً.</p>
+
+            <p>مع الأيام، حدث تحول مذهل داخل جدران المعمل. التردد الذي أثقل كاهلهم في البداية تحول إلى شغف يتألق في أعينهم. لم يعد الطلاب يكتفون بتنفيذ التكليفات، بل أصبحوا يفكرون بمنطقية وإبداع، يحللون المشكلات ويفكرون في حلول برمجية لها. رأيت في عيونهم فخر المبتكر عندما تعمل اللعبة أو البرمجية التي صمموها بنجاح.</p>
+        </section>
+
+        <section class="card">
+            <h2>👩‍🏫 دوري كمعلمة في المبادرة</h2>
+            <p>لم يكن النجاح ليتأتى بمجرد إتاحة المنصة، بل كان يتطلب توجيهاً مستمراً ورعاية لكل طالب وفق قدراته:</p>
+            <ul class="grid-list">
+                <li>🌱 <strong>كسر حاجز الخوف:</strong> تحويل المفاهيم الجافة إلى أفكار قريبة من واقعهم.</li>
+                <li>🎯 <strong>مراعاة الفروق الفردية:</strong> تقديم دعم مخصص للطلاب المتعثرين وتحديات إضافية للمتميزين.</li>
+                <li>💡 <strong>التوجيه لا الإجابة:</strong> طرح أسئلة منطقية تدفع الطالب لإيجاد الحل بنفسه.</li>
+                <li>📈 <strong>التطوير المهني الذاتي:</strong> إعادة اكتشاف وتطوير أدواتي الشرحية الرقمية مع كل درس.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>✨ أثر التجربة على الطلاب</h2>
+            <div class="highlight-box">
+                <p><strong>• التحول من الاستهلاك إلى الإبداع:</strong> لم يعد الطالب مجرد مستخدم للتكنولوجيا، بل أصلح صانعاً لها.</p>
+                <p><strong>• التفكير المنطقي:</strong> تبسيط المشكلات المعقدة وتقسيمها إلى خطوات برمجية متتابعة.</p>
+                <p><strong>• الثقة بالنفس:</strong> شعور الطالب بالإنجاز عند نجاحه في كتابة الأكواد وتصميم ألعابه الخاصة.</p>
+            </div>
+        </section>
+
+        <section class="card" style="border-right-color: var(--accent-color);">
+            <h2>🌟 خاتمة: مثلث النجاح التعليمي</h2>
+            <p>اليوم، وأنا أقف في نهاية الفصل أراقب طلابي وهم يتنقلون بثقة بين عناصر الذكاء الاصطناعي وأكواد "كيريو"، تيقنت أن المنصات الرقمية المتقدمة مهما بلغت قوة التقنية فيها، تظل مجرد أدوات ساكنة.</p>
+            <p><strong>إن السحر الحقيقي يحدث فقط عندما تلتقي التكنولوجيا المبتكرة مع إيمان المعلم وعزيمة الطالب، لنصنع معاً جيلًا لا يكتفي بإستهلاك المستقبل، بل يبرمجه بيده.</strong></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>مشروع تربوي تعليمي — تجربة تطبيق منصة QUREO اليابانية في المدارس المصرية</p>
+        </div>
+    </footer>
+
+</body>
+</html>
